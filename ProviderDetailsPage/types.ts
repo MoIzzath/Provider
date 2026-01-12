@@ -1,0 +1,37 @@
+export interface ICurrentValues {
+  providerId?: string;
+  providerName?: string;
+  alias?: string;
+  legalName?: string;
+  tradingName?: string;
+  registrationNumber?: string;
+  providerType?: string;
+  country?: string;
+  city?: string;
+  addressLine1?: string;
+  addressLine2?: string;
+  state?: string;
+  postcode?: string;
+  primaryEmail?: string;
+  primaryPhone?: string;
+  criticality?: string;
+  criticalityDescription?: string;
+  riskRating?: string;
+  providerQuality?: string;
+  qualityRating?: string;
+  qualityDescription?: string;
+  dataProtectionCompliance?: string;
+  operationalResilience?: string;
+  slaAdherence?: string;
+  vpsScore?: string;
+  providerStatus?: string;
+  planDate?: Date;
+  phaseInDate?: Date;
+  activeDate?: Date;
+  phaseOutDate?: Date | null;
+  endOfLifeDate?: Date | null;
+  dueDiligenceCompleted?: boolean;
+  dueDiligenceDate?: Date | null;
+  dueDiligenceBy?: string;
+  description?: string;
+}
